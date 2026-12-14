@@ -1,19 +1,7 @@
 # Reproducibility scope
 
-## What this compact public package supports
+The public aggregate script independently recomputes the grouped means and sample SDs of the 40 historical main-run aggregate metrics and the 8 full/mapping-disjoint attenuation summaries from 80 aggregate rows. It also verifies input coverage and key uniqueness. Historical run tables were verified against archived SHA-256 before constructing the companion; three previously missing [0,1] SD values were calculated without changing any historical result. The overlap-only summaries were taken from user-executed output and are not independently recomputable from this public snapshot. Original controls are included as aggregate metrics. The private-input read-only script is an adapted, privacy-minimized version of the executed procedure; its syntax and public output projection are tested, but not an independent 40-archive rerun. It requires authorized frozen splits, two result tables, all prediction archives, and official mapping files. No new inference or training.
 
-1. Inspection of the original `[0,1]` experiment notebook and canonical MobileNetV2 preprocessing notebook.
-2. Exact verification of the five frozen group-aware split manifests.
-3. Reproduction of the 30-run `[0,1]`/control aggregate results from the archived result table.
-4. Reproduction of paper-facing 2×2×2 aggregate tables, Holm-corrected contrasts, calibration summaries, control summaries, and split summaries.
-5. Inspection of recorded audit summaries for prediction integrity, model loading, split leakage, canonical persistence, and near-duplicate screening.
+Phase 8A matched each test image by literal official mapping label, excluded labels also present in original train or validation, and used the same test mask for the four configurations within each split. NPZs have no explicit filenames; alignment is reconstructed from notebook evaluation order, label sequences, archive checksums, and metric checks, not proof of within-class identity. AUC is unavailable in one overlap-only split (single class); summary uses available splits, no imputation. Repeated partitions are not independent cohorts. Mean and sample SD summarize split-level contrasts; no inferential interaction p-value or population CI. Original training and validation unchanged, alias reconciliation not performed, no patient-disjoint claim. Learning-rate differences confound training regime; no causal interpretation or clinical generalization. Details are in the associated manuscript and supplement.
 
-## What is not independently re-computable from this compact release alone
-
-- the 40 individual main-run prediction archives are not all present in the working container used to assemble this package;
-- the 25 original and 20 canonical Keras model archives are not duplicated here;
-- the raw 27,558-image dataset is not redistributed;
-- exact numeric per-run 2,000-replicate bootstrap interval files were not independently recovered during manuscript assembly;
-- the exact implementation of the secondary similarity score recorded as “SSIM” in the final near-duplicate audit has not been recovered and must not be represented as canonical local-window SSIM without verification.
-
-The included aggregate canonical tables are publication-facing verified outputs, not a substitute for the absent per-run canonical prediction archives.
+Only full-test and mapping-disjoint aggregate run metrics are included, with total image counts; overlap-only results are represented by cross-split mean, sample SD and sign count, without class-specific counts or mapping labels. This is not proof of end-to-end reproduction from raw images. Historical release is unchanged and has its own scope/limitations.

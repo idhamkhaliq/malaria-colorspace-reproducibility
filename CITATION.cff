@@ -1,22 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this reproducibility package, please cite the associated article and this archived release."
-title: "Data, Code, and Reproducibility Package for Color Representation, Fine-Tuning, and Shortcut-Sensitive Cues in Deep Learning-Based Malaria Cell Classification"
+message: Cite this versioned companion and the associated article when available;
+  cite the historical v2.0.0 DOI for the original archived release.
+title: 'Reproducibility companion for When Color Matters Less: Representation Sensitivity
+  Across Frozen and Fine-Tuned MobileNetV2 Models for Malaria Cell Classification'
 type: software
 authors:
-  - family-names: Khaliq
-    given-names: Idham
-    orcid: "https://orcid.org/0009-0004-5214-5583"
-  - family-names: Uturestantix
-    given-names: Uturestantix
-    orcid: "https://orcid.org/0000-0001-8321-8731"
-version: 2.0.0
-date-released: 2026-09-16
+- family-names: Khaliq
+  given-names: Idham
+  orcid: https://orcid.org/0009-0004-5214-5583
+  affiliation: Universitas Ahmad Dahlan, Indonesia
+- family-names: Uturestantix
+  orcid: https://orcid.org/0000-0001-8321-8731
+  affiliation: Universitas Cenderawasih, Indonesia
+- family-names: Warokka
+  given-names: Ari
+  orcid: https://orcid.org/0000-0003-2332-4780
+  affiliation: Tongmyong University, Republic of Korea
+version: 2.1.0
+repository-code: https://github.com/idhamkhaliq/malaria-colorspace-reproducibility
 keywords:
-  - malaria
-  - deep learning
-  - medical image classification
-  - color representation
-  - transfer learning
-  - shortcut learning
-  - reproducibility
-repository-code: "https://github.com/idhamkhaliq/malaria-colorspace-reproducibility"
+- malaria
+- MobileNetV2
+- color representation
+- reproducibility
+- sensitivity analysis

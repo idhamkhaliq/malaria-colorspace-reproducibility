@@ -1,9 +1,3 @@
 # Code availability
 
-This release contains the archived notebooks and post-hoc analysis script used to reproduce the experimental design and publication-facing analyses. No private credentials are included.
-
-Recommended public-release statement after deposition:
-
-> Code, frozen split manifests, aggregate result tables, and reproducibility audit files are available at <REPOSITORY_URL_OR_DOI>.
-
-Replace the placeholder only after the public repository/DOI exists.
+Historical source notebooks, verification utilities and results are referenced at https://github.com/idhamkhaliq/malaria-colorspace-reproducibility/tree/v2.0.0 and https://doi.org/10.5281/zenodo.22801688. The two notebook Git blobs used to reconstruct evaluation order are 93b7bb9ab9cfbbe10721dddf70d7ba18d24bd09a and e1a75aadb81e9302d18d388b5074652ae4d72242; exact historical executed notebook bytes were not established. This aggregate companion supplies a tested standard-library recomputation script and an adapted Phase 8A private-input procedure, not a full independent end-to-end replication. A new DOI is not asserted until verified.

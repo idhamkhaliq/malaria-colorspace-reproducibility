@@ -1,21 +1,10 @@
-# Public repository release checklist
+# v2.1.0 release checklist
 
-## Required before DOI/publication
-- [ ] Exact source-dataset access URL inserted.
-- [ ] Code license selected by authors.
-- [ ] Derived-data/results licensing statement selected by authors.
-- [ ] Repository name and version confirmed.
-- [ ] Package validation script returns PASS.
-- [ ] SHA-256 manifest frozen.
-- [ ] No credentials, tokens, private Drive links, or `kaggle.json` included.
-- [ ] Optional large-artifact deposit decision documented.
-- [ ] Zenodo/OSF DOI obtained.
-- [ ] Manuscript Data Availability and Code Availability statements updated with DOI.
-
-## Recommended GitHub + Zenodo workflow
-1. Create a public GitHub repository from this folder.
-2. Add an explicit license selected by the authors.
-3. Tag the release as `v2.0.0`.
-4. Connect/import the tagged release to Zenodo and mint a DOI.
-5. Cite the version-specific DOI in the manuscript.
-6. Use future version numbers for any later corrections; do not silently replace the archived release.
+- [x] Frozen historical result-table checksums and aggregate ESM_3 source matched.
+- [x] Three-author attribution aligned with current manuscript; historical attribution preserved.
+- [x] New archive omits identifiers, raw data, model/prediction files and private logs.
+- [x] Aggregate recomputation and schema checks pass; adapted private-input script not a full rerun.
+- [x] Historical v2.0.0 DOI and GitHub commit recorded.
+- [ ] Publish v2.1.0 from `release/v2.1.0` (not main).
+- [ ] Verify GitHub tag/release and Zenodo record's version, three creators, exact file listing and version DOI.
+- [ ] Align manuscript availability/reference and final QA after real DOI confirmation.

@@ -1,0 +1,32 @@
+{
+  "title": "Reproducibility companion for When Color Matters Less: Representation Sensitivity Across Frozen and Fine-Tuned MobileNetV2 Models for Malaria Cell Classification",
+  "upload_type": "software",
+  "version": "2.1.0",
+  "creators": [
+    {
+      "name": "Khaliq, Idham",
+      "orcid": "0009-0004-5214-5583",
+      "affiliation": "Universitas Ahmad Dahlan, Indonesia"
+    },
+    {
+      "name": "Uturestantix",
+      "orcid": "0000-0001-8321-8731",
+      "affiliation": "Universitas Cenderawasih, Indonesia"
+    },
+    {
+      "name": "Warokka, Ari",
+      "orcid": "0000-0003-2332-4780",
+      "affiliation": "Tongmyong University, Republic of Korea"
+    }
+  ],
+  "description": "<p>Aggregate-only reproducibility companion for the three-author manuscript. It includes frozen run-level aggregate metrics, corrected summary documentation, and a post hoc literal mapping-label exclusion analysis; no retraining or new inference. It does not establish person-level independence or external clinical validity. Historical release: <a href=\"https://doi.org/10.5281/zenodo.22801688\">v2.0.0</a>, preserved unchanged. The archive does not contain raw images, mapping rows, patient-like identifiers, split manifests, individual predictions, models or private logs. Original documentation and derived outputs are CC BY 4.0; source code is MIT under the included notice. Third-party materials retain their original rights.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "malaria",
+    "MobileNetV2",
+    "color representation",
+    "reproducibility",
+    "sensitivity analysis"
+  ]
+}
